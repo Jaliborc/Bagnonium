@@ -53,6 +53,4 @@ Addon.Settings.ProfileDefaults = {
 	}, FrameDefaults)
 }
 
-Addon.Settings.GlobalDefaults = {
-	slotBackground = Addon.IsMainline and 3 or 2
-}
+Addon.Settings.GlobalDefaults = {}
