@@ -15,14 +15,14 @@ local FrameDefaults = {
 	skin = 'Combuctor',
 	activeRules = {}, brokerObject = ADDON .. 'Launcher',
 	rules = {
-		sidebar = AsArray({'all', 'tradegoods', 'consumable', 'armor', 'questitem', 'miscellaneous'}),
-		tabs = AsArray({'all'})},
+		sidebar = AsArray{'all', 'tradegoods', 'consumable', 'armor', 'questitem', 'miscellaneous'},
+		tabs = AsArray{'all'}},
 	
 	strata = 'HIGH', alpha = 1, scale = 1,
 	point = 'TOPLEFT',
 	x = 15, y = -115,
 
-	bagBreak = Addon.IsModern and 1 or 0,
+	breaks = AsArray{0}, bagBreak = Addon.IsModern and 1 or 0,
 	breakSpace = 1.3, spacing = 2, itemScale = 1.25,
 
 	color = {PANEL_BACKGROUND_COLOR:GetRGBA()},
@@ -35,14 +35,14 @@ Addon.Settings.ProfileDefaults = {
 		point = 'BOTTOMRIGHT',
 		x = -13, y = 104,
 
-		rules = {tabs = AsArray({'all', 'normal', 'trade'})},
+		rules = {tabs = AsArray{'all', 'normal', 'trade'}},
 		skin = Addon.Skins.Default,
 		currency = true,
 	}, FrameDefaults),
 
 	bank = Addon:SetDefaults({
 		width = Addon.IsMainline and 927 or 694, height = Addon.IsMainline and 674 or 436,
-		rules = {tabs = Addon.IsRetail and AsArray({'all', 'player', 'account'}) or AsArray({'all', 'normal', 'trade'})},
+		rules = {tabs = Addon.IsRetail and AsArray{'all', 'player', 'account'} or AsArray{'all', 'normal', 'trade'}},
 		skin = Addon.IsMainline and 'Smooth' or 'Combuctor',
 		deposit = true, currency = true,
 	}, FrameDefaults),
