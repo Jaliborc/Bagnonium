@@ -1,3 +1,8 @@
+### 12.1.17
+* __All__: Fixed client sorting looping endlessly when identical item stacks overflowed the bag they were being sorted into (such as ammo and quivers).
+* __All__: Fixed the bag break layout miswrapping when custom layout breaks were empty, missing, or duplicated a computed break.
+* __All__: Fixed equipment set border coloring not working on older clients (Forever and Classic Era).
+
 ### 12.1.16
 * __Retail__: Updated for Echoes of the Worldcore.
 * __All__: Fixed an issue upgrading settings from v12.1.14.
