@@ -104,11 +104,14 @@ function Frame:Layout()
 	end
 
 	local x = 0
-	for i, button in ipairs_reverse(self:GetExtraButtons()) do
-		x = x + button:GetWidth() + (button.off or 0)
-		
-		button:SetPoint('LEFT', self.SortButton, x,0)
-		button:Show()
+	for _, call in ipairs_reverse(self.MenuButtons) do
+		local button = call(self)
+		if button then
+			x = x + button:GetWidth() + (button.off or 0)
+			
+			button:SetPoint('LEFT', self.SortButton, x,0)
+			button:Show()
+		end
 	end
 
 	self.CurrencyTracker:SetShown(self.profile.currency)
